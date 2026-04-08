@@ -1,12 +1,11 @@
 import { useState } from "react";
 
 function AgregarTareas(){
-    const [tareas, setTareas] = useState(["Estudiar", "Practicar", "Descansar"]);
-    const [tarea, setTarea] = useState("")
+    const [tareas, setTareas] = useState(["Estudiar", "Practicar", "Descansar"]); //Inicializa arreglo
+    const [tarea, setTarea] = useState("") //Inicializa tarea vacía
     
     function agregarTarea(event) {
         event.preventDefault() //Evita que se recargue la web
-        console.log(tarea)
         setTareas([...tareas,tarea]) //Crea un nuevo arreglo con las tareas existentes y agrega la nueva tarea
         setTarea("") //Setea la tarea
     }
